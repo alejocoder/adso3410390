@@ -1,267 +1,542 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>YouTube — Watch</title>
+    <title>YouTube - Watch (Dark)</title>
     <link rel="stylesheet" href="css/youtube.css">
 </head>
 <body>
-<div class="shell">
 
-    <!-- ===== HEADER ===== -->
-    <header class="header">
-        <div class="header-left">
-            <button class="icon-btn" aria-label="Menu">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
-                </svg>
-            </button>
-            <a class="logo" href="home.html">
-                <svg width="28" height="20" viewBox="0 0 90 20" fill="#ff0000">
-                    <path d="M27.9727 3.12324C27.6435 1.89323 26.6768 0.926623 25.4468 0.597366C23.2197 2.24288e-07 14.285 0 14.285 0C14.285 0 5.35042 2.24288e-07 3.12323 0.597366C1.89323 0.926623 0.926623 1.89323 0.597366 3.12324C2.24288e-07 5.35042 0 10 0 10C0 10 2.24288e-07 14.6496 0.597366 16.8768C0.926623 18.1068 1.89323 19.0734 3.12323 19.4026C5.35042 20 14.285 20 14.285 20C14.285 20 23.2197 20 25.4468 19.4026C26.6768 19.0734 27.6435 18.1068 27.9727 16.8768C28.5701 14.6496 28.5701 10 28.5701 10C28.5701 10 28.5701 5.35042 27.9727 3.12324Z"/>
-                    <path fill="#fff" d="M11.4285 14.2857L18.8497 10L11.4285 5.71429V14.2857Z"/>
-                </svg>
-                <span class="logo-text">YouTube<sup>CO</sup></span>
-            </a>
-        </div>
+<svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+        <path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/>
+    </symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24">
+        <path d="M20 5H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zM11 8h2v2h-2V8zm-3 0h2v2H8V8zm-3 0h2v2H5V8zm0 3h2v2H5v-2zm3 0h2v2H8v-2zm3 0h2v2h-2v-2zm3 0h2v2h-2v-2zm3 0h2v2h-2v-2zm0 3v2H5v-2h14z"/>
+    </symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24">
+        <path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5.5-3a5.5 5.5 0 0 1-11 0H5a6.5 6.5 0 0 0 5.5 6.42V20h3v-2.58A6.5 6.5 0 0 0 19 11h-1.5z"/>
+    </symbol>
+    <symbol id="i-create" viewBox="0 0 24 24">
+        <path d="M14 4h-3v5H6v3h5v5h3v-5h5V9h-5V4zM4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 2v16h16V4H4z"/>
+    </symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24">
+        <path d="M12 22a2.2 2.2 0 0 0 2.2-2.2H9.8A2.2 2.2 0 0 0 12 22zm7-5.5v-1l-1-1v-4.9a6 6 0 0 0-5-5.9V3h-2v.7a6 6 0 0 0-5 5.9v4.9l-1 1v1h14z"/>
+    </symbol>
+    <symbol id="i-home" viewBox="0 0 24 24">
+        <path d="M12 3.2 2.6 11.5l1.3 1.5L5 11.9V21h5.5v-5.5h3V21H19v-9.1l1.1 1.1 1.3-1.5L12 3.2z"/>
+    </symbol>
+    <symbol id="i-shorts" viewBox="0 0 24 24">
+        <path d="M17.8 4.3a4.4 4.4 0 0 0-3.7-.3L5.6 7.2A4.4 4.4 0 0 0 3 11.1v1.8a4.4 4.4 0 0 0 2.6 3.9l8.5 3.2a4.4 4.4 0 0 0 5.8-2.5l1.7-5.2a4.4 4.4 0 0 0-2.7-5.5l-1.1-2.5zm-4.5 4.8 4.9 2.9-4.9 2.9V9.1z"/>
+    </symbol>
+    <symbol id="i-subs" viewBox="0 0 24 24">
+        <path d="M4 6h13v2H4V6zm0 5h13v2H4v-2zm0 5h9v2H4v-2zm14-7.5 5 3.5-5 3.5v-7z"/>
+    </symbol>
+    <symbol id="i-you" viewBox="0 0 24 24">
+        <path d="M12 12a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zm0 2.1c-4.3 0-8 2.2-8 4.9V21h16v-2c0-2.7-3.7-4.9-8-4.9z"/>
+    </symbol>
+    <symbol id="i-history" viewBox="0 0 24 24">
+        <path d="M13 3a9 9 0 1 0 8.5 12h-2.1A7 7 0 1 1 13 5v3l5-4-5-4v3zm-1 5v6l5 3 1-1.7-4-2.3V8h-2z"/>
+    </symbol>
+    <symbol id="i-play" viewBox="0 0 24 24">
+        <path d="M8 5v14l11-7L8 5z"/>
+    </symbol>
+    <symbol id="i-next" viewBox="0 0 24 24">
+        <path d="M6 5l8 7-8 7V5zm10 0h2v14h-2V5z"/>
+    </symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24">
+        <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/>
+    </symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24">
+        <path d="M19.4 13a7.7 7.7 0 0 0 .1-1 7.7 7.7 0 0 0-.1-1l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3h-4l-.4 2.9a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.5 11a7.7 7.7 0 0 0-.1 1 7.7 7.7 0 0 0 .1 1l-2.1 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1L11 21h4l.4-2.9a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.5L19.4 13zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/>
+    </symbol>
+    <symbol id="i-cc" viewBox="0 0 24 24">
+        <path d="M21 4H3a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 14H3V6h18v12zM8.4 9.5a2.4 2.4 0 0 0 0 4.8c.7 0 1.3-.3 1.7-.8l1.2 1.1a4 4 0 1 1 0-5.4l-1.2 1.1a2.4 2.4 0 0 0-1.7-.8zm6.4 0a2.4 2.4 0 0 0 0 4.8c.7 0 1.3-.3 1.7-.8l1.2 1.1a4 4 0 1 1 0-5.4l-1.2 1.1a2.4 2.4 0 0 0-1.7-.8z"/>
+    </symbol>
+    <symbol id="i-mini" viewBox="0 0 24 24">
+        <path d="M21 3H3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm0 16H3V5h18v14zm-9-7h7v4h-7v-4z"/>
+    </symbol>
+    <symbol id="i-theater" viewBox="0 0 24 24">
+        <path d="M19 6H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2zm0 10H5V8h14v8zM3 2h18v2H3V2zm0 18h18v2H3v-2z"/>
+    </symbol>
+    <symbol id="i-fullscreen" viewBox="0 0 24 24">
+        <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/>
+    </symbol>
+    <symbol id="i-like" viewBox="0 0 24 24">
+        <path d="M2 20h4V9H2v11zm20-9.5A2.5 2.5 0 0 0 19.5 8h-5.8l.9-4.6a1.6 1.6 0 0 0-1.6-1.9L12 1 5.4 8.6A2 2 0 0 0 5 10v8a2 2 0 0 0 2 2h10.5a2.5 2.5 0 0 0 2.4-1.8 2.5 2.5 0 0 0 .6-1.7V10.5z"/>
+    </symbol>
+    <symbol id="i-dislike" viewBox="0 0 24 24">
+        <path d="M22 4h-4v11h4V4zM2 13.5A2.5 2.5 0 0 0 4.5 16h5.8l-.9 4.6a1.6 1.6 0 0 0 1.6 1.9L12 23l6.6-7.6A2 2 0 0 0 19 14V6a2 2 0 0 0-2-2H6.5a2.5 2.5 0 0 0-2.4 1.8A2.5 2.5 0 0 0 3.5 7.5v6z"/>
+    </symbol>
+    <symbol id="i-share" viewBox="0 0 24 24">
+        <path d="M14 9V5l7 7-7 7v-4.1C7 14.9 3.5 17 2 20c1-6 4-10.2 12-11z"/>
+    </symbol>
+    <symbol id="i-download" viewBox="0 0 24 24">
+        <path d="M12 3h2v10.2l3.6-3.6L19 11l-7 7-7-7 1.4-1.4 3.6 3.6V3h2zM5 19h14v2H5v-2z"/>
+    </symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24">
+        <path d="M9.6 7.6 12 10l2.4-2.4a3 3 0 1 1 1.4 1.4L13.4 11.4l2.4 2.4a3 3 0 1 1-1.4 1.4L12 12.8l-2.4 2.4a3 3 0 1 1-1.4-1.4l2.4-2.4-2.4-2.4a3 3 0 1 1 1.4-1.4zM6 6a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm0 10a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm12 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm0-10a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/>
+    </symbol>
+    <symbol id="i-save" viewBox="0 0 24 24">
+        <path d="M6 3h12a2 2 0 0 1 2 2v16l-8-5-8 5V5a2 2 0 0 1 2-2z"/>
+    </symbol>
+    <symbol id="i-more" viewBox="0 0 24 24">
+        <path d="M12 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm0 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm0 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/>
+    </symbol>
+    <symbol id="i-verified" viewBox="0 0 24 24">
+        <path d="M12 2l2.4 2.1 3.2-.3.9 3.1 2.8 1.6-1.4 2.9 1.4 2.9-2.8 1.6-.9 3.1-3.2-.3L12 22l-2.4-2.1-3.2.3-.9-3.1-2.8-1.6 1.4-2.9-1.4-2.9 2.8-1.6.9-3.1 3.2.3L12 2z"/>
+        <path fill="#0f0f0f" d="M10.6 15.6l-3-3 1.4-1.4 1.6 1.6 4.4-4.4 1.4 1.4-5.8 5.8z"/>
+    </symbol>
+    <symbol id="i-sort" viewBox="0 0 24 24">
+        <path d="M7 10l5 5 5-5H7z"/>
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24">
+        <path d="M12 21s-7-4.5-9.3-9.2C1.2 8.2 3 5 6.4 5c2 0 3.4 1.1 4.2 2.2l1.4 1.9 1.4-1.9C14.2 6.1 15.6 5 17.6 5 21 5 22.8 8.2 21.3 11.8 19 16.5 12 21 12 21z"/>
+    </symbol>
+</svg>
 
-        <div class="header-center">
-            <form class="search-form" action="search.html">
-                <input class="search-input" type="text" placeholder="Search" aria-label="Search">
-                <button class="search-btn" type="submit" aria-label="Search">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/>
-                    </svg>
+<header class="yt-header">
+    <div class="header-start">
+        <button class="icon-btn" type="button" aria-label="Abrir menú de navegación">
+            <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+        </button>
+        <a class="brand" href="watch.html" aria-label="YouTube inicio">
+            <svg class="brand-mark" viewBox="0 0 28 20" aria-hidden="true">
+                <path fill="#ff0000" d="M27.97 3.12C27.64 1.89 26.68.93 25.45.6 23.22 0 14.29 0 14.29 0S5.35 0 3.12.6C1.89.93.93 1.89.6 3.12 0 5.35 0 10 0 10s0 4.65.6 6.88c.33 1.23 1.29 2.2 2.52 2.52 2.23.6 11.17.6 11.17.6s8.93 0 11.16-.6a3.59 3.59 0 0 0 2.52-2.52c.6-2.23.6-6.88.6-6.88s0-4.65-.6-6.88z"/>
+                <path fill="#fff" d="M11.43 14.29 18.85 10l-7.42-4.29v8.58z"/>
+            </svg>
+            <span class="brand-name">YouTube</span>
+            <span class="brand-country">CO</span>
+        </a>
+    </div>
+
+    <div class="header-center">
+        <form class="search-form" role="search" onsubmit="return false">
+            <div class="search-field">
+                <input type="text" placeholder="Buscar" aria-label="Buscar">
+                <button class="keyboard-btn" type="button" aria-label="Buscar con el teclado">
+                    <svg class="icon" aria-hidden="true"><use href="#i-keyboard"></use></svg>
                 </button>
-            </form>
-            <button class="mic-btn" aria-label="Voice search">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5.5-3a5.5 5.5 0 0 1-11 0H5a6.5 6.5 0 0 0 5.5 6.42V20h3v-2.58A6.5 6.5 0 0 0 19 11h-1.5z"/>
-                </svg>
+            </div>
+            <button class="search-submit" type="submit" aria-label="Buscar">
+                <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
             </button>
-        </div>
+        </form>
+        <button class="mic-btn" type="button" aria-label="Buscar con voz">
+            <svg class="icon" aria-hidden="true"><use href="#i-mic"></use></svg>
+        </button>
+    </div>
 
-        <div class="header-right">
-            <button class="icon-btn" aria-label="Create">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M18.4 3H5.6A2.6 2.6 0 0 0 3 5.6v12.8A2.6 2.6 0 0 0 5.6 21h12.8a2.6 2.6 0 0 0 2.6-2.6V5.6A2.6 2.6 0 0 0 18.4 3zM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7zm4-8h1.5a1 1 0 1 1 0 2H16a1 1 0 1 1 0-2z"/>
-                </svg>
-            </button>
-            <button class="icon-btn" aria-label="Apps">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6 0h4v-4h-4v4zm6-10v4h4V4h-4zm-6 4h4V4h-4v4zm6 6h4v-4h-4v4zm0 6h4v-4h-4v4z"/>
-                </svg>
-            </button>
-            <button class="icon-btn" aria-label="Notifications">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 22a2.2 2.2 0 0 0 2.2-2.2H9.8A2.2 2.2 0 0 0 12 22zm7-5.5v-1l-1-1v-4.9a6 6 0 0 0-5-5.9V3h-2v.7a6 6 0 0 0-5 5.9v4.9l-1 1v1h14z"/>
-                </svg>
-            </button>
-            <img class="avatar" src="https://i.pravatar.cc/150?img=12" alt="Profile">
-        </div>
-    </header>
+    <div class="header-end">
+        <button class="icon-btn" type="button" aria-label="Crear">
+            <svg class="icon" aria-hidden="true"><use href="#i-create"></use></svg>
+        </button>
+        <button class="icon-btn notification-btn" type="button" aria-label="Notificaciones">
+            <svg class="icon" aria-hidden="true"><use href="#i-bell"></use></svg>
+            <span class="notification-badge">3</span>
+        </button>
+        <button class="profile-btn" type="button" aria-label="Cuenta">
+            <span class="avatar avatar-user">HJ</span>
+        </button>
+    </div>
+</header>
 
-    <!-- ===== MAIN ===== -->
+<div class="app-shell">
+    <nav class="rail" aria-label="Navegación principal">
+        <a class="rail-item" href="#">
+            <svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg>
+            <span>Inicio</span>
+        </a>
+        <a class="rail-item" href="#">
+            <svg class="icon" aria-hidden="true"><use href="#i-shorts"></use></svg>
+            <span>Shorts</span>
+        </a>
+        <a class="rail-item" href="#">
+            <svg class="icon" aria-hidden="true"><use href="#i-subs"></use></svg>
+            <span>Suscripciones</span>
+        </a>
+        <a class="rail-item" href="#">
+            <svg class="icon" aria-hidden="true"><use href="#i-you"></use></svg>
+            <span>Tú</span>
+        </a>
+        <a class="rail-item" href="#">
+            <svg class="icon" aria-hidden="true"><use href="#i-history"></use></svg>
+            <span>Historial</span>
+        </a>
+    </nav>
+
     <main class="watch-layout">
-        <!-- LEFT COLUMN -->
-        <section class="watch-column">
-            <div class="player">
-                <img src="https://picsum.photos/seed/figma1/1280/720" alt="Video frame">
-                <div class="player-overlay">
-                    <div class="play-circle">
-                        <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        <div class="watch-primary">
+            <section class="player" aria-label="Reproductor de video">
+                <div class="player-scene" aria-hidden="true">
+                    <span class="scene-glow scene-glow-a"></span>
+                    <span class="scene-glow scene-glow-b"></span>
+                    <div class="scene-window">
+                        <div class="scene-toolbar">
+                            <span class="scene-dots"><i></i><i></i><i></i></span>
+                            <span class="scene-address">figma.com/file/dashboard-30min</span>
+                        </div>
+                        <div class="scene-body">
+                            <aside class="scene-sidebar">
+                                <span class="scene-logo">F</span>
+                                <i></i><i></i><i></i><i></i><i></i>
+                            </aside>
+                            <div class="scene-dashboard">
+                                <div class="scene-dash-head">
+                                    <span>Analytics</span>
+                                    <span class="scene-live">Live</span>
+                                </div>
+                                <div class="scene-stats">
+                                    <div><small>Views</small><strong>+128%</strong></div>
+                                    <div><small>Users</small><strong>24.8k</strong></div>
+                                    <div><small>Retention</small><strong>76%</strong></div>
+                                </div>
+                                <div class="scene-chart">
+                                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="scene-caption">
+                        <span class="scene-kicker">Curso completo</span>
+                        <strong>Diseña un dashboard moderno</strong>
+                        <small>Auto Layout · Variables · Componentes</small>
                     </div>
                 </div>
-            </div>
+
+                <div class="player-shade" aria-hidden="true"></div>
+
+                <button class="big-play" type="button" aria-label="Reproducir">
+                    <svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>
+                </button>
+
+                <div class="player-controls">
+                    <div class="progress" aria-hidden="true">
+                        <span class="progress-buffer"></span>
+                        <span class="progress-played"></span>
+                        <span class="progress-knob"></span>
+                    </div>
+                    <div class="controls-row">
+                        <button class="player-btn" type="button" aria-label="Reproducir">
+                            <svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>
+                        </button>
+                        <button class="player-btn" type="button" aria-label="Siguiente video">
+                            <svg class="icon" aria-hidden="true"><use href="#i-next"></use></svg>
+                        </button>
+                        <button class="player-btn" type="button" aria-label="Silenciar">
+                            <svg class="icon" aria-hidden="true"><use href="#i-volume"></use></svg>
+                        </button>
+                        <span class="time">07:42 / 18:32</span>
+                        <span class="controls-spacer"></span>
+                        <button class="player-btn" type="button" aria-label="Subtítulos">
+                            <svg class="icon" aria-hidden="true"><use href="#i-cc"></use></svg>
+                        </button>
+                        <button class="player-btn" type="button" aria-label="Configuración">
+                            <svg class="icon" aria-hidden="true"><use href="#i-settings"></use></svg>
+                        </button>
+                        <button class="player-btn" type="button" aria-label="Minirreproductor">
+                            <svg class="icon" aria-hidden="true"><use href="#i-mini"></use></svg>
+                        </button>
+                        <button class="player-btn" type="button" aria-label="Modo cine">
+                            <svg class="icon" aria-hidden="true"><use href="#i-theater"></use></svg>
+                        </button>
+                        <button class="player-btn" type="button" aria-label="Pantalla completa">
+                            <svg class="icon" aria-hidden="true"><use href="#i-fullscreen"></use></svg>
+                        </button>
+                    </div>
+                </div>
+            </section>
 
             <h1 class="watch-title">Figma Tutorial: Design a Modern Dashboard in 30 Minutes</h1>
 
-            <div class="watch-meta">
-                <span class="watch-stats">1,234,567 views &nbsp;•&nbsp; Feb 14, 2026</span>
-                <div class="action-row">
-                    <button class="action-btn like">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M2 20h4V9H2v11zm20-9.5A2.5 2.5 0 0 0 19.5 8h-5.8l.9-4.6a1.6 1.6 0 0 0-1.6-1.9L12 1 5.4 8.6A2 2 0 0 0 5 10v8a2 2 0 0 0 2 2h10.5a2.5 2.5 0 0 0 2.5-2 2.5 2.5 0 0 0 .8-1.8V10.5z"/></svg>
-                        125K
-                    </button>
-                    <button class="action-btn dislike">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 4h-4v11h4V4zM16 13.5 9.6 21a1.6 1.6 0 0 1-2-.3 1.7 1.7 0 0 1-.4-1.7l1-4.4a.5.5 0 0 0-.5-.6H2.5A2.5 2.5 0 0 1 0 12a2 2 0 0 1 .3-1.1L4.3 3a2 2 0 0 1 1.7-1h8.5A2.5 2.5 0 0 1 17 4.5V14a2 2 0 0 1-.5 1.3 2 2 0 0 1-.5-.8z"/></svg>
-                        3.2K
-                    </button>
-                    <button class="action-btn">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 2 10v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V10L12 2zm5 11h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/></svg>
-                        Share
-                    </button>
-                    <button class="action-btn">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9V5l7 7-7 7v-4.1C7 14.9 3.5 17 2 20c1-6 4-10.2 12-11z"/></svg>
-                        Remix
-                    </button>
-                    <button class="action-btn">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M14 6V4h-4v2h4zM4 8v11h16V8H4zm16-2a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h4V2a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2h4z"/></svg>
-                        Save
-                    </button>
-                    <button class="icon-btn" aria-label="More">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm0 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4zm0 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>
-                    </button>
+            <div class="watch-bar">
+                <div class="channel-info">
+                    <a class="channel-avatar-link" href="#" aria-label="Figma Weekly">
+                        <span class="avatar avatar-channel">FW</span>
+                    </a>
+                    <div class="channel-copy">
+                        <a class="channel-name" href="#">
+                            Figma Weekly
+                            <svg class="verified" aria-label="Verificado"><use href="#i-verified"></use></svg>
+                        </a>
+                        <span class="channel-subs">1.8 M de suscriptores</span>
+                    </div>
+                    <button class="subscribe-btn" type="button">Suscribirse</button>
                 </div>
-            </div>
 
-            <div class="channel-bar">
-                <img class="ch-avatar" src="https://i.pravatar.cc/150?img=32" alt="Channel avatar">
-                <div>
-                    <div class="channel-name">Figma Weekly</div>
-                    <div class="channel-sub">1.8M subscribers</div>
+                <div class="actions">
+                    <div class="pill-group">
+                        <button class="pill like" type="button">
+                            <svg class="icon" aria-hidden="true"><use href="#i-like"></use></svg>
+                            <span>125 K</span>
+                        </button>
+                        <span class="pill-divider"></span>
+                        <button class="pill dislike" type="button" aria-label="No me gusta">
+                            <svg class="icon" aria-hidden="true"><use href="#i-dislike"></use></svg>
+                        </button>
+                    </div>
+                    <button class="pill share" type="button">
+                        <svg class="icon" aria-hidden="true"><use href="#i-share"></use></svg>
+                        <span>Compartir</span>
+                    </button>
+                    <button class="pill download" type="button">
+                        <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+                        <span>Descargar</span>
+                    </button>
+                    <button class="pill clip" type="button">
+                        <svg class="icon" aria-hidden="true"><use href="#i-clip"></use></svg>
+                        <span>Recortar</span>
+                    </button>
+                    <button class="pill save" type="button">
+                        <svg class="icon" aria-hidden="true"><use href="#i-save"></use></svg>
+                        <span>Guardar</span>
+                    </button>
+                    <button class="pill pill-icon" type="button" aria-label="Más acciones">
+                        <svg class="icon" aria-hidden="true"><use href="#i-more"></use></svg>
+                    </button>
                 </div>
-                <button class="subscribe-btn">Subscribe</button>
             </div>
 
             <div class="description">
-                <div class="desc-meta">134,216 views &nbsp;•&nbsp; Feb 14, 2026</div>
-                <p>In this 30-minute crash course you'll build a complete modern dashboard in Figma using Auto Layout, variables, and components. Perfect for designers who want to level up their workflow.</p>
-                <p style="margin-top:8px"><b>Chapters:</b> 00:00 Intro · 01:24 Setup · 05:10 Auto Layout · 12:40 Components · 20:15 Variables · 27:30 Export</p>
-            </div>
-
-            <div class="comments-header">
-                <span class="comments-count">1,245 Comments</span>
-                <button class="comments-sort">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7 10l5 5 5-5H7z"/></svg>
-                    Sort by
+                <div class="desc-meta">
+                    <strong>134 216 visualizaciones</strong>
+                    <span>14 feb 2026</span>
+                    <span class="hashtags">#Figma #DiseñoUI #Dashboard</span>
+                </div>
+                <p>En este curso intensivo de 30 minutos vas a construir un dashboard moderno desde cero en Figma usando Auto Layout, variables y componentes. Ideal para diseñadores que quieren mejorar su flujo de trabajo y crear interfaces escalables.</p>
+                <p class="chapters"><strong>Capítulos:</strong> 00:00 Intro · 01:24 Setup · 05:10 Auto Layout · 12:40 Componentes · 20:15 Variables · 27:30 Exportar</p>
+                <button class="show-more" type="button">
+                    Mostrar más
+                    <svg class="icon" aria-hidden="true"><use href="#i-sort"></use></svg>
                 </button>
             </div>
 
-            <div class="comment">
-                <img class="ch-avatar" src="https://i.pravatar.cc/150?img=5" alt="">
-                <div>
-                    <div class="comment-author"><span class="name">Laura Designs</span><span class="time">3 days ago</span></div>
-                    <p class="comment-text">This tutorial saved my career! I recreated the dashboard for my portfolio and got hired the next week. Thank you Figma Weekly!</p>
-                    <div class="comment-actions">
-                        <button>
-                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M2 20h4V9H2v11zm20-9.5A2.5 2.5 0 0 0 19.5 8h-5.8l.9-4.6a1.6 1.6 0 0 0-1.6-1.9L12 1 5.4 8.6A2 2 0 0 0 5 10v8a2 2 0 0 0 2 2h10.5a2.5 2.5 0 0 0 2.5-2 2.5 2.5 0 0 0 .8-1.8V10.5z"/></svg>
-                            1.2K
-                        </button>
-                        <button>Reply</button>
+            <section class="comments" aria-label="Comentarios">
+                <div class="comments-head">
+                    <h2>1 245 comentarios</h2>
+                    <button class="sort-btn" type="button">
+                        <svg class="icon" aria-hidden="true"><use href="#i-sort"></use></svg>
+                        Ordenar por
+                    </button>
+                </div>
+
+                <div class="comment-compose">
+                    <span class="avatar avatar-user">HJ</span>
+                    <div class="compose-body">
+                        <div class="compose-input">Agrega un comentario...</div>
+                        <div class="compose-actions">
+                            <button type="button">Cancelar</button>
+                            <button class="comment-submit" type="button">Comentar</button>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="comment">
-                <img class="ch-avatar" src="https://i.pravatar.cc/150?img=9" alt="">
-                <div>
-                    <div class="comment-author"><span class="name">Carlos M</span><span class="time">2 days ago</span></div>
-                    <p class="comment-text">The part about variables at 20:15 was mind-blowing. I had no idea you could do that. More content like this please!</p>
-                    <div class="comment-actions">
-                        <button>
-                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M2 20h4V9H2v11zm20-9.5A2.5 2.5 0 0 0 19.5 8h-5.8l.9-4.6a1.6 1.6 0 0 0-1.6-1.9L12 1 5.4 8.6A2 2 0 0 0 5 10v8a2 2 0 0 0 2 2h10.5a2.5 2.5 0 0 0 2.5-2 2.5 2.5 0 0 0 .8-1.8V10.5z"/></svg>
-                            854
+                <article class="comment">
+                    <span class="avatar avatar-1">LD</span>
+                    <div class="comment-body">
+                        <div class="comment-author">
+                            <span class="name">Laura Designs</span>
+                            <span class="time">hace 3 días</span>
+                        </div>
+                        <p>¡Este tutorial me salvó la carrera! Recreé el dashboard para mi portafolio y me contrataron la semana siguiente. ¡Gracias Figma Weekly!</p>
+                        <div class="comment-actions">
+                            <button type="button">
+                                <svg class="icon" aria-hidden="true"><use href="#i-like"></use></svg>
+                                1.2 K
+                            </button>
+                            <button type="button">
+                                <svg class="icon" aria-hidden="true"><use href="#i-dislike"></use></svg>
+                            </button>
+                            <button type="button">Responder</button>
+                        </div>
+                        <button class="replies-toggle" type="button">
+                            <svg class="icon" aria-hidden="true"><use href="#i-sort"></use></svg>
+                            24 respuestas
                         </button>
-                        <button>Reply</button>
                     </div>
-                </div>
+                </article>
+
+                <article class="comment">
+                    <span class="avatar avatar-2">CM</span>
+                    <div class="comment-body">
+                        <div class="comment-author">
+                            <span class="name">Carlos M</span>
+                            <span class="time">hace 2 días</span>
+                            <span class="creator-heart" title="Le gustó al creador">
+                                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
+                            </span>
+                        </div>
+                        <p>La parte de las variables en el minuto 20:15 fue increíble. No tenía idea de que se podía hacer eso. ¡Más contenido así, por favor!</p>
+                        <div class="comment-actions">
+                            <button type="button">
+                                <svg class="icon" aria-hidden="true"><use href="#i-like"></use></svg>
+                                854
+                            </button>
+                            <button type="button">
+                                <svg class="icon" aria-hidden="true"><use href="#i-dislike"></use></svg>
+                            </button>
+                            <button type="button">Responder</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="comment">
+                    <span class="avatar avatar-3">DP</span>
+                    <div class="comment-body">
+                        <div class="comment-author">
+                            <span class="name">Dev in Progress</span>
+                            <span class="time">hace 1 día</span>
+                        </div>
+                        <p>Buen video. Estaría genial un seguimiento sobre cómo convertir este archivo de Figma en código React funcional.</p>
+                        <div class="comment-actions">
+                            <button type="button">
+                                <svg class="icon" aria-hidden="true"><use href="#i-like"></use></svg>
+                                301
+                            </button>
+                            <button type="button">
+                                <svg class="icon" aria-hidden="true"><use href="#i-dislike"></use></svg>
+                            </button>
+                            <button type="button">Responder</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="comment">
+                    <span class="avatar avatar-4">MR</span>
+                    <div class="comment-body">
+                        <div class="comment-author">
+                            <span class="name">Maria R.</span>
+                            <span class="time">hace 18 horas</span>
+                        </div>
+                        <p>Por fin un tutorial que explica el Auto Layout sin dar vueltas. Ya quiero ver la segunda parte.</p>
+                        <div class="comment-actions">
+                            <button type="button">
+                                <svg class="icon" aria-hidden="true"><use href="#i-like"></use></svg>
+                                97
+                            </button>
+                            <button type="button">
+                                <svg class="icon" aria-hidden="true"><use href="#i-dislike"></use></svg>
+                            </button>
+                            <button type="button">Responder</button>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </div>
+
+        <aside class="watch-secondary" aria-label="Videos recomendados">
+            <div class="upnext-head">
+                <h2>A continuación</h2>
+                <label class="autoplay">
+                    <span>Reproducción automática</span>
+                    <input type="checkbox" checked aria-label="Reproducción automática">
+                    <span class="switch" aria-hidden="true"></span>
+                </label>
             </div>
 
-            <div class="comment">
-                <img class="ch-avatar" src="https://i.pravatar.cc/150?img=11" alt="">
-                <div>
-                    <div class="comment-author"><span class="name">Dev in Progress</span><span class="time">1 day ago</span></div>
-                    <p class="comment-text">Great video. It'd be awesome if you did a follow-up on turning this Figma file into working React code.</p>
-                    <div class="comment-actions">
-                        <button>
-                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M2 20h4V9H2v11zm20-9.5A2.5 2.5 0 0 0 19.5 8h-5.8l.9-4.6a1.6 1.6 0 0 0-1.6-1.9L12 1 5.4 8.6A2 2 0 0 0 5 10v8a2 2 0 0 0 2 2h10.5a2.5 2.5 0 0 0 2.5-2 2.5 2.5 0 0 0 .8-1.8V10.5z"/></svg>
-                            301
-                        </button>
-                        <button>Reply</button>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- RIGHT COLUMN -->
-        <aside class="watch-column">
-            <div class="upnext-card">
-                <a class="upnext-thumb" href="watch.html">
-                    <img src="https://picsum.photos/seed/figma3/336/189" alt="">
+            <a class="upnext-card" href="#">
+                <div class="thumb thumb-1">
+                    <span class="thumb-art">DS</span>
                     <span class="duration">9:27</span>
-                </a>
-                <div class="upnext-meta">
-                    <h3 class="upnext-title">Design Systems 101: Tokens, Components, and Variants</h3>
-                    <div class="upnext-channel">Figma Weekly</div>
-                    <div class="upnext-stats">1.5M views • 3 days ago</div>
                 </div>
-            </div>
+                <div class="upnext-meta">
+                    <h3>Design Systems 101: Tokens, Components, and Variants</h3>
+                    <span class="upnext-channel">Figma Weekly</span>
+                    <span class="upnext-stats">1.5 M de visualizaciones · hace 3 días</span>
+                </div>
+            </a>
 
-            <div class="upnext-card">
-                <a class="upnext-thumb" href="watch.html">
-                    <img src="https://picsum.photos/seed/figma2/336/189" alt="">
+            <a class="upnext-card" href="#">
+                <div class="thumb thumb-2">
+                    <span class="thumb-art">2026</span>
                     <span class="duration">18:02</span>
-                </a>
-                <div class="upnext-meta">
-                    <h3 class="upnext-title">UI Design Trends 2026 — What's Hot in Interfaces</h3>
-                    <div class="upnext-channel">Design Course</div>
-                    <div class="upnext-stats">845K views • 5 days ago</div>
                 </div>
-            </div>
+                <div class="upnext-meta">
+                    <h3>UI Design Trends 2026 - What's Hot in Interfaces</h3>
+                    <span class="upnext-channel">Design Course</span>
+                    <span class="upnext-stats">845 K de visualizaciones · hace 5 días</span>
+                </div>
+            </a>
 
-            <div class="upnext-card">
-                <a class="upnext-thumb" href="watch.html">
-                    <img src="https://picsum.photos/seed/figma4/336/189" alt="">
+            <a class="upnext-card" href="#">
+                <div class="thumb thumb-3">
+                    <span class="thumb-art">UI</span>
                     <span class="duration">21:09</span>
-                </a>
-                <div class="upnext-meta">
-                    <h3 class="upnext-title">Prototyping Interactions in Figma: Smart Animate Guide</h3>
-                    <div class="upnext-channel">Figma Weekly</div>
-                    <div class="upnext-stats">1.1M views • 1 week ago</div>
                 </div>
-            </div>
+                <div class="upnext-meta">
+                    <h3>Prototyping Interactions in Figma: Smart Animate Guide</h3>
+                    <span class="upnext-channel">Figma Weekly</span>
+                    <span class="upnext-stats">1.1 M de visualizaciones · hace 1 semana</span>
+                </div>
+            </a>
 
-            <div class="upnext-card">
-                <a class="upnext-thumb" href="watch.html">
-                    <img src="https://picsum.photos/seed/code1/336/189" alt="">
+            <a class="upnext-card" href="#">
+                <div class="thumb thumb-4">
+                    <span class="thumb-art">CSS</span>
                     <span class="duration">25:10</span>
-                </a>
-                <div class="upnext-meta">
-                    <h3 class="upnext-title">CSS Grid Masterclass — Layouts Without the Pain</h3>
-                    <div class="upnext-channel">PixelPerfect</div>
-                    <div class="upnext-stats">980K views • 1 week ago</div>
                 </div>
-            </div>
+                <div class="upnext-meta">
+                    <h3>CSS Grid Masterclass - Layouts Without the Pain</h3>
+                    <span class="upnext-channel">PixelPerfect</span>
+                    <span class="upnext-stats">980 K de visualizaciones · hace 1 semana</span>
+                </div>
+            </a>
 
-            <div class="upnext-card">
-                <a class="upnext-thumb" href="watch.html">
-                    <img src="https://picsum.photos/seed/figma5/336/189" alt="">
+            <a class="upnext-card" href="#">
+                <div class="thumb thumb-5">
+                    <span class="thumb-art">PF</span>
                     <span class="duration">11:47</span>
-                </a>
-                <div class="upnext-meta">
-                    <h3 class="upnext-title">How I Built My Portfolio With Figma and React</h3>
-                    <div class="upnext-channel">Design Course</div>
-                    <div class="upnext-stats">655K views • 3 days ago</div>
                 </div>
-            </div>
+                <div class="upnext-meta">
+                    <h3>How I Built My Portfolio With Figma and React</h3>
+                    <span class="upnext-channel">Design Course</span>
+                    <span class="upnext-stats">655 K de visualizaciones · hace 3 días</span>
+                </div>
+            </a>
 
-            <div class="upnext-card">
-                <a class="upnext-thumb" href="watch.html">
-                    <img src="https://picsum.photos/seed/code2/336/189" alt="">
+            <a class="upnext-card" href="#">
+                <div class="thumb thumb-6">
+                    <span class="thumb-art">JS</span>
                     <span class="duration">32:48</span>
-                </a>
-                <div class="upnext-meta">
-                    <h3 class="upnext-title">JavaScript Fundamentals Every Developer Must Know</h3>
-                    <div class="upnext-channel">UI Dev Academy</div>
-                    <div class="upnext-stats">1.9M views • 4 days ago</div>
                 </div>
-            </div>
+                <div class="upnext-meta">
+                    <h3>JavaScript Fundamentals Every Developer Must Know</h3>
+                    <span class="upnext-channel">UI Dev Academy</span>
+                    <span class="upnext-stats">1.9 M de visualizaciones · hace 4 días</span>
+                </div>
+            </a>
 
-            <div class="upnext-card">
-                <a class="upnext-thumb" href="watch.html">
-                    <img src="https://picsum.photos/seed/game1/336/189" alt="">
+            <a class="upnext-card" href="#">
+                <div class="thumb thumb-7">
+                    <span class="thumb-art">AL</span>
                     <span class="duration">1:02:14</span>
-                </a>
-                <div class="upnext-meta">
-                    <h3 class="upnext-title">Building UI Prototypes With Auto Layout in Figma</h3>
-                    <div class="upnext-channel">Design Course</div>
-                    <div class="upnext-stats">712K views • 6 days ago</div>
                 </div>
-            </div>
+                <div class="upnext-meta">
+                    <h3>Building UI Prototypes With Auto Layout in Figma</h3>
+                    <span class="upnext-channel">Design Course</span>
+                    <span class="upnext-stats">712 K de visualizaciones · hace 6 días</span>
+                </div>
+            </a>
+
+            <a class="upnext-card" href="#">
+                <div class="thumb thumb-8">
+                    <span class="thumb-art">UX</span>
+                    <span class="duration">14:36</span>
+                </div>
+                <div class="upnext-meta">
+                    <h3>UX Research: From Interviews to Actionable Insights</h3>
+                    <span class="upnext-channel">Product Lab</span>
+                    <span class="upnext-stats">430 K de visualizaciones · hace 2 días</span>
+                </div>
+            </a>
         </aside>
     </main>
 </div>
+
 </body>
 </html>
