@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="JavaScript logo">
+    <rect width="200" height="200" fill="#f7df1e"/>
+    <text x="188" y="188" text-anchor="end"
+          font-family="'Arial Black', 'Helvetica Neue', Arial, sans-serif"
+          font-size="120" font-weight="900" letter-spacing="-8"
+          fill="#323330">JS</text>
+</svg>

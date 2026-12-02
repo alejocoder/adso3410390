@@ -335,3 +335,73 @@ menu a aside small {
         height: 350px;
     }
 }
+
+/* ===== 02-JavaScript ===== */
+body.javascript {
+    --js-yellow: #f7df1e;
+    --js-yellow-deep: #e0c400;
+    --js-black: #323330;
+    background:
+        radial-gradient(900px 500px at 50% -10%, rgba(247, 223, 30, 0.14), transparent 70%),
+        linear-gradient(135deg, var(--js-black) 0%, #1b1a17 100%);
+    display: block;
+    padding: 0;
+}
+
+.javascript main section {
+    background-color: #000;
+    border-radius: 0.4rem;
+    margin: 2rem auto;
+    padding: 0.4rem;
+}
+
+.javascript header h1 {
+    background: linear-gradient(135deg, var(--js-yellow), var(--js-yellow-deep));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 0 22px rgba(247, 223, 30, 0.25));
+}
+
+.javascript header h3 {
+    color: #cfcabd;
+}
+
+.javascript header img {
+    display: block;
+    width: 130px;
+    max-width: 60%;
+    margin: 0 auto;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(247, 223, 30, 0.22);
+}
+
+.javascript menu a {
+    background: rgba(247, 223, 30, 0.05);
+    border-color: rgba(247, 223, 30, 0.15);
+}
+
+.javascript menu a:hover {
+    background: rgba(247, 223, 30, 0.12);
+    border-color: var(--js-yellow);
+    box-shadow: 0 10px 30px rgba(247, 223, 30, 0.18);
+}
+
+.javascript menu a span {
+    color: var(--js-yellow);
+    font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.javascript .back a:hover {
+    background: rgba(247, 223, 30, 0.18);
+}
+
+.javascript .back a:hover svg {
+    fill: var(--js-yellow);
+}
+
+@media (max-width: 480px) {
+    .javascript header img {
+        width: 105px;
+    }
+}
